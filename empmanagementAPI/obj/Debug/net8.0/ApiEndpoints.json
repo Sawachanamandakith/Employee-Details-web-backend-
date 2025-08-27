@@ -1,0 +1,575 @@
+[
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_DepartmentController",
+    "Method": "AddDepartment",
+    "RelativePath": "api/HR_Department/AddDepartment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "divisionid",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_DepartmentController",
+    "Method": "DeleteDepartment",
+    "RelativePath": "api/HR_Department/DeleteDepartment",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_DepartmentController",
+    "Method": "GetAllDepartments",
+    "RelativePath": "api/HR_Department/GetAllDepartments",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_DepartmentController",
+    "Method": "UpdateDepartment",
+    "RelativePath": "api/HR_Department/UpdateDepartment",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "divisionid",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_DesignationControllers",
+    "Method": "AddDesignation",
+    "RelativePath": "api/HR_DesignationControllers/AddDesignation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "details",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_DesignationControllers",
+    "Method": "DeleteDesignation",
+    "RelativePath": "api/HR_DesignationControllers/DeleteDesignation",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_DesignationControllers",
+    "Method": "GetAllDesignations",
+    "RelativePath": "api/HR_DesignationControllers/GetAllDesignations",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_DesignationControllers",
+    "Method": "UpdateDesignation",
+    "RelativePath": "api/HR_DesignationControllers/UpdateDesignation",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "details",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_DivisionControllers",
+    "Method": "AddDivision",
+    "RelativePath": "api/HR_DivisionControllers/AddDivision",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_DivisionControllers",
+    "Method": "DeleteDivision",
+    "RelativePath": "api/HR_DivisionControllers/DeleteDivision",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_DivisionControllers",
+    "Method": "GetAllDivisions",
+    "RelativePath": "api/HR_DivisionControllers/GetAllDivisions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_DivisionControllers",
+    "Method": "UpdateDivision",
+    "RelativePath": "api/HR_DivisionControllers/UpdateDivision",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_EducationControllers",
+    "Method": "AddEducation",
+    "RelativePath": "api/HR_EducationControllers/AddEducation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "institution",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_EducationControllers",
+    "Method": "DeleteEducation",
+    "RelativePath": "api/HR_EducationControllers/DeleteEducation",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_EducationControllers",
+    "Method": "GetAllEducations",
+    "RelativePath": "api/HR_EducationControllers/GetAllEducations",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_EducationControllers",
+    "Method": "UpdateEducation",
+    "RelativePath": "api/HR_EducationControllers/UpdateEducation",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "institution",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_EmployeeControllers",
+    "Method": "AddEmployee",
+    "RelativePath": "api/HR_EmployeeControllers/AddEmployee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "emp",
+        "Type": "empmanagementAPI.Models.HR_Employee_Details",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_EmployeeControllers",
+    "Method": "DeleteEmployee",
+    "RelativePath": "api/HR_EmployeeControllers/DeleteEmployee",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_EmployeeControllers",
+    "Method": "GetAllEmployees",
+    "RelativePath": "api/HR_EmployeeControllers/GetAllEmployees",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_EmployeeControllers",
+    "Method": "UpdateEmployee",
+    "RelativePath": "api/HR_EmployeeControllers/UpdateEmployee",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "emp",
+        "Type": "empmanagementAPI.Models.HR_Employee_Details",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_HomeTownControllers",
+    "Method": "AddHomeTown",
+    "RelativePath": "api/HR_HomeTownControllers/AddHomeTown",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "city",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_HomeTownControllers",
+    "Method": "DeleteHomeTown",
+    "RelativePath": "api/HR_HomeTownControllers/DeleteHomeTown",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_HomeTownControllers",
+    "Method": "GetAllHomeTowns",
+    "RelativePath": "api/HR_HomeTownControllers/GetAllHomeTowns",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_HomeTownControllers",
+    "Method": "UpdateHomeTown",
+    "RelativePath": "api/HR_HomeTownControllers/UpdateHomeTown",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "city",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_LocationControllers",
+    "Method": "AddLocation",
+    "RelativePath": "api/HR_LocationControllers/AddLocation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "divisionid",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "departmentid",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_LocationControllers",
+    "Method": "DeleteLocation",
+    "RelativePath": "api/HR_LocationControllers/DeleteLocation",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_LocationControllers",
+    "Method": "GetAllLocations",
+    "RelativePath": "api/HR_LocationControllers/GetAllLocations",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.HR_LocationControllers",
+    "Method": "UpdateLocation",
+    "RelativePath": "api/HR_LocationControllers/UpdateLocation",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "divisionid",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "departmentid",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.LoginControllers",
+    "Method": "Login",
+    "RelativePath": "api/LoginControllers",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "login",
+        "Type": "empmanagementAPI.Models.Login",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "empmanagementAPI.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[empmanagementAPI.WeatherForecast, empmanagementAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

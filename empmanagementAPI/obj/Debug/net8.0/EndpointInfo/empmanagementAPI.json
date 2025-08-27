@@ -1,0 +1,955 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "empmanagementAPI",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/HR_Department/AddDepartment": {
+      "post": {
+        "tags": [
+          "HR_Department"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "divisionid",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_Department/UpdateDepartment": {
+      "put": {
+        "tags": [
+          "HR_Department"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "divisionid",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_Department/DeleteDepartment": {
+      "delete": {
+        "tags": [
+          "HR_Department"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_Department/GetAllDepartments": {
+      "get": {
+        "tags": [
+          "HR_Department"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_DesignationControllers/AddDesignation": {
+      "post": {
+        "tags": [
+          "HR_DesignationControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "details",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_DesignationControllers/UpdateDesignation": {
+      "put": {
+        "tags": [
+          "HR_DesignationControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "details",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_DesignationControllers/DeleteDesignation": {
+      "delete": {
+        "tags": [
+          "HR_DesignationControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_DesignationControllers/GetAllDesignations": {
+      "get": {
+        "tags": [
+          "HR_DesignationControllers"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_DivisionControllers/AddDivision": {
+      "post": {
+        "tags": [
+          "HR_DivisionControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_DivisionControllers/UpdateDivision": {
+      "put": {
+        "tags": [
+          "HR_DivisionControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_DivisionControllers/DeleteDivision": {
+      "delete": {
+        "tags": [
+          "HR_DivisionControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_DivisionControllers/GetAllDivisions": {
+      "get": {
+        "tags": [
+          "HR_DivisionControllers"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_EducationControllers/AddEducation": {
+      "post": {
+        "tags": [
+          "HR_EducationControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "institution",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_EducationControllers/UpdateEducation": {
+      "put": {
+        "tags": [
+          "HR_EducationControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "institution",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_EducationControllers/DeleteEducation": {
+      "delete": {
+        "tags": [
+          "HR_EducationControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_EducationControllers/GetAllEducations": {
+      "get": {
+        "tags": [
+          "HR_EducationControllers"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_EmployeeControllers/AddEmployee": {
+      "post": {
+        "tags": [
+          "HR_EmployeeControllers"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HR_Employee_Details"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HR_Employee_Details"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HR_Employee_Details"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_EmployeeControllers/UpdateEmployee": {
+      "put": {
+        "tags": [
+          "HR_EmployeeControllers"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HR_Employee_Details"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/HR_Employee_Details"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/HR_Employee_Details"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_EmployeeControllers/DeleteEmployee": {
+      "delete": {
+        "tags": [
+          "HR_EmployeeControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_EmployeeControllers/GetAllEmployees": {
+      "get": {
+        "tags": [
+          "HR_EmployeeControllers"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_HomeTownControllers/AddHomeTown": {
+      "post": {
+        "tags": [
+          "HR_HomeTownControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "city",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_HomeTownControllers/UpdateHomeTown": {
+      "put": {
+        "tags": [
+          "HR_HomeTownControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "city",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_HomeTownControllers/DeleteHomeTown": {
+      "delete": {
+        "tags": [
+          "HR_HomeTownControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_HomeTownControllers/GetAllHomeTowns": {
+      "get": {
+        "tags": [
+          "HR_HomeTownControllers"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_LocationControllers/AddLocation": {
+      "post": {
+        "tags": [
+          "HR_LocationControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "divisionid",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "departmentid",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_LocationControllers/UpdateLocation": {
+      "put": {
+        "tags": [
+          "HR_LocationControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "name",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "divisionid",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "departmentid",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_LocationControllers/DeleteLocation": {
+      "delete": {
+        "tags": [
+          "HR_LocationControllers"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/HR_LocationControllers/GetAllLocations": {
+      "get": {
+        "tags": [
+          "HR_LocationControllers"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/LoginControllers": {
+      "post": {
+        "tags": [
+          "LoginControllers"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Login"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Login"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Login"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/WeatherForecast": {
+      "get": {
+        "tags": [
+          "WeatherForecast"
+        ],
+        "operationId": "GetWeatherForecast",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "HR_Employee_Details": {
+        "type": "object",
+        "properties": {
+          "hR_Emp_id": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Emp_DOB": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "hR_Emp_Gender": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Emp_Status": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Emp_NameWithInitials": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Emp_fullName": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Emp_AddressL1": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Emp_AddressL2": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Emp_AddressL3": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_EMP_updateBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_EMP_updateDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "hR_EMP_createBy": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_EMP_createDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "hR_Location_name": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Division_name": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Department_name": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_hometown_name": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Edu_name": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Designation_name": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Location_id": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Division_id": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Department_id": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_hometown_id": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Edu_id": {
+            "type": "string",
+            "nullable": true
+          },
+          "hR_Designation_id": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Login": {
+        "type": "object",
+        "properties": {
+          "username": {
+            "type": "string",
+            "nullable": true
+          },
+          "password": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "WeatherForecast": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "temperatureC": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "temperatureF": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "summary": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

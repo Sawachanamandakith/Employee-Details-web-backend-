@@ -1,0 +1,256 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|c:\\users\\sawam\\source\\repos\\empmanagementapi\\empmanagementapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|solutionrelative:empmanagementapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|c:\\users\\sawam\\source\\repos\\empmanagementapi\\empmanagementapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|solutionrelative:empmanagementapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|c:\\users\\sawam\\source\\repos\\empmanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|c:\\users\\sawam\\source\\repos\\empmanagementapi\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|solutionrelative:models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|c:\\users\\sawam\\source\\repos\\empmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|c:\\users\\sawam\\source\\repos\\empmanagementapi\\models\\hr_education_details.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|solutionrelative:models\\hr_education_details.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|c:\\users\\sawam\\source\\repos\\empmanagementapi\\dal\\hr_divisiondal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|solutionrelative:dal\\hr_divisiondal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|c:\\users\\sawam\\source\\repos\\empmanagementapi\\controllers\\hr_designationcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|solutionrelative:controllers\\hr_designationcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|c:\\users\\sawam\\source\\repos\\empmanagementapi\\controllers\\hr_departmentcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|solutionrelative:controllers\\hr_departmentcontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|c:\\users\\sawam\\source\\repos\\empmanagementapi\\controllers\\logincontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|solutionrelative:controllers\\logincontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|c:\\users\\sawam\\source\\repos\\empmanagementapi\\controllers\\hr_employeecontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|solutionrelative:controllers\\hr_employeecontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|c:\\users\\sawam\\source\\repos\\empmanagementapi\\dal\\hr_employeedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|solutionrelative:dal\\hr_employeedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|c:\\users\\sawam\\source\\repos\\empmanagementapi\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|solutionrelative:context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|c:\\users\\sawam\\source\\repos\\empmanagementapi\\dal\\logindal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23439D8D-BBA9-4C56-85A1-7C69E8C1FEAA}|empmanagementAPI.csproj|solutionrelative:dal\\logindal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "empmanagementAPI.http",
+              "DocumentMoniker": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\empmanagementAPI.http",
+              "RelativeDocumentMoniker": "empmanagementAPI.http",
+              "ToolTip": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\empmanagementAPI.http",
+              "RelativeToolTip": "empmanagementAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-07-14T03:54:12.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "empmanagementAPI",
+              "DocumentMoniker": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\empmanagementAPI.csproj",
+              "RelativeDocumentMoniker": "empmanagementAPI.csproj",
+              "ToolTip": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\empmanagementAPI.csproj",
+              "RelativeToolTip": "empmanagementAPI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-14T03:55:22.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HR_Education_Details.cs",
+              "DocumentMoniker": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Models\\HR_Education_Details.cs",
+              "RelativeDocumentMoniker": "Models\\HR_Education_Details.cs",
+              "ToolTip": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Models\\HR_Education_Details.cs",
+              "RelativeToolTip": "Models\\HR_Education_Details.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T03:52:10.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T09:31:42.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-04T06:38:25.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HR_DivisionDAL.cs",
+              "DocumentMoniker": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\DAL\\HR_DivisionDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\HR_DivisionDAL.cs",
+              "ToolTip": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\DAL\\HR_DivisionDAL.cs",
+              "RelativeToolTip": "DAL\\HR_DivisionDAL.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T03:52:07.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Models\\Login.cs",
+              "RelativeDocumentMoniker": "Models\\Login.cs",
+              "ToolTip": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Models\\Login.cs",
+              "RelativeToolTip": "Models\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T06:34:58.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HR_DesignationControllers.cs",
+              "DocumentMoniker": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Controllers\\HR_DesignationControllers.cs",
+              "RelativeDocumentMoniker": "Controllers\\HR_DesignationControllers.cs",
+              "ToolTip": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Controllers\\HR_DesignationControllers.cs",
+              "RelativeToolTip": "Controllers\\HR_DesignationControllers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T03:52:06.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HR_DepartmentControllers.cs",
+              "DocumentMoniker": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Controllers\\HR_DepartmentControllers.cs",
+              "RelativeDocumentMoniker": "Controllers\\HR_DepartmentControllers.cs",
+              "ToolTip": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Controllers\\HR_DepartmentControllers.cs",
+              "RelativeToolTip": "Controllers\\HR_DepartmentControllers.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T03:51:54.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HR_EmployeeControllers.cs",
+              "DocumentMoniker": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Controllers\\HR_EmployeeControllers.cs",
+              "RelativeDocumentMoniker": "Controllers\\HR_EmployeeControllers.cs",
+              "ToolTip": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Controllers\\HR_EmployeeControllers.cs",
+              "RelativeToolTip": "Controllers\\HR_EmployeeControllers.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T07:05:14.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginControllers.cs",
+              "DocumentMoniker": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Controllers\\LoginControllers.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoginControllers.cs",
+              "ToolTip": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Controllers\\LoginControllers.cs",
+              "RelativeToolTip": "Controllers\\LoginControllers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T07:04:21.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginDAL.cs",
+              "DocumentMoniker": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\DAL\\LoginDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\LoginDAL.cs",
+              "ToolTip": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\DAL\\LoginDAL.cs",
+              "RelativeToolTip": "DAL\\LoginDAL.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-06T06:43:53.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HR_EmployeeDAL.cs",
+              "DocumentMoniker": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\DAL\\HR_EmployeeDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\HR_EmployeeDAL.cs",
+              "ToolTip": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\DAL\\HR_EmployeeDAL.cs",
+              "RelativeToolTip": "DAL\\HR_EmployeeDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T03:06:25.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\sawam\\source\\repos\\empmanagementAPI\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-20T09:46:32.659Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
